@@ -44,13 +44,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			11/29/2026, 2:43:24 PM
+			11/30/2026, 5:43:34 PM
 		</td>
 		<td>
-			3065
+			3092
 		</td>
 		<td>
-			6249
+			6309
 		</td>
 	</tr>
 	<tr>
@@ -60,13 +60,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			11/29/2026, 2:43:26 PM
+			11/30/2026, 5:43:38 PM
 		</td>
 		<td>
-			565
+			568
 		</td>
 		<td>
-			999
+			1003
 		</td>
 	</tr>
 	<tr>
@@ -76,13 +76,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			11/27/2026, 3:47:29 PM
+			11/30/2026, 5:43:35 PM
 		</td>
 		<td>
-			257
+			258
 		</td>
 		<td>
-			473
+			474
 		</td>
 	</tr>
 	<tr>
@@ -92,13 +92,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			11/29/2026, 2:43:25 PM
+			11/30/2026, 5:43:36 PM
 		</td>
 		<td>
-			143
+			144
 		</td>
 		<td>
-			329
+			331
 		</td>
 	</tr>
 	<tr>
@@ -343,6 +343,22 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/FiorenMas/msc.com-python-crawler">
+				msc.com-python-crawler
+			</a>
+		</td>
+		<td>
+			11/30/2026, 5:43:38 PM
+		</td>
+		<td>
+			12
+		</td>
+		<td>
+			15
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/FiorenMas/etkg">
 				etkg
 			</a>
@@ -355,22 +371,6 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 		</td>
 		<td>
 			13
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/FiorenMas/msc.com-python-crawler">
-				msc.com-python-crawler
-			</a>
-		</td>
-		<td>
-			10/14/2026, 10:48:56 AM
-		</td>
-		<td>
-			11
-		</td>
-		<td>
-			14
 		</td>
 	</tr>
 	<tr>
