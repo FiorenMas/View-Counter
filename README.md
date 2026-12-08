@@ -28,13 +28,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/7/2026, 5:50:31 PM
+			12/8/2026, 5:25:04 PM
 		</td>
 		<td>
-			319548
+			319796
 		</td>
 		<td>
-			638823
+			639260
 		</td>
 	</tr>
 	<tr>
@@ -44,13 +44,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/7/2026, 5:50:26 PM
+			12/8/2026, 5:24:58 PM
 		</td>
 		<td>
-			3269
+			3306
 		</td>
 		<td>
-			6678
+			6749
 		</td>
 	</tr>
 	<tr>
