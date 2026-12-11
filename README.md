@@ -28,13 +28,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/9/2026, 7:38:08 PM
+			12/11/2026, 10:37:54 PM
 		</td>
 		<td>
-			320038
+			320268
 		</td>
 		<td>
-			639670
+			640078
 		</td>
 	</tr>
 	<tr>
@@ -44,13 +44,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/9/2026, 7:38:02 PM
+			12/11/2026, 10:37:48 PM
 		</td>
 		<td>
-			3356
+			3381
 		</td>
 		<td>
-			6853
+			6896
 		</td>
 	</tr>
 	<tr>
@@ -92,13 +92,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/9/2026, 7:38:04 PM
+			12/11/2026, 10:37:50 PM
 		</td>
 		<td>
-			145
+			146
 		</td>
 		<td>
-			332
+			337
 		</td>
 	</tr>
 	<tr>
@@ -108,13 +108,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/5/2026, 2:52:29 PM
+			12/11/2026, 10:37:49 PM
 		</td>
 		<td>
-			142
+			143
 		</td>
 		<td>
-			330
+			331
 		</td>
 	</tr>
 	<tr>
@@ -151,6 +151,22 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/FiorenMas/lnreader-plugins">
+				lnreader-plugins
+			</a>
+		</td>
+		<td>
+			12/11/2026, 10:37:52 PM
+		</td>
+		<td>
+			40
+		</td>
+		<td>
+			73
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/FiorenMas/dnspeed">
 				dnspeed
 			</a>
@@ -163,22 +179,6 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 		</td>
 		<td>
 			57
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/FiorenMas/lnreader-plugins">
-				lnreader-plugins
-			</a>
-		</td>
-		<td>
-			12/7/2026, 5:50:30 PM
-		</td>
-		<td>
-			39
-		</td>
-		<td>
-			72
 		</td>
 	</tr>
 	<tr>
@@ -375,6 +375,22 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/FiorenMas/hagezi-to-nextdns">
+				hagezi-to-nextdns
+			</a>
+		</td>
+		<td>
+			12/11/2026, 10:37:51 PM
+		</td>
+		<td>
+			11
+		</td>
+		<td>
+			12
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/FiorenMas/github-visitors-counter-action">
 				github-visitors-counter-action
 			</a>
@@ -387,22 +403,6 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 		</td>
 		<td>
 			34
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/FiorenMas/hagezi-to-nextdns">
-				hagezi-to-nextdns
-			</a>
-		</td>
-		<td>
-			11/17/2026, 3:07:07 PM
-		</td>
-		<td>
-			10
-		</td>
-		<td>
-			11
 		</td>
 	</tr>
 	<tr>
@@ -439,6 +439,22 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/FiorenMas/lnreader-extended">
+				lnreader-extended
+			</a>
+		</td>
+		<td>
+			12/11/2026, 10:37:52 PM
+		</td>
+		<td>
+			7
+		</td>
+		<td>
+			14
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/FiorenMas/remic">
 				remic
 			</a>
@@ -451,22 +467,6 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 		</td>
 		<td>
 			8
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/FiorenMas/lnreader-extended">
-				lnreader-extended
-			</a>
-		</td>
-		<td>
-			12/3/2026, 2:04:14 PM
-		</td>
-		<td>
-			6
-		</td>
-		<td>
-			12
 		</td>
 	</tr>
 	<tr>
