@@ -28,13 +28,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/12/2026, 12:55:01 PM
+			12/14/2026, 11:51:18 PM
 		</td>
 		<td>
-			320762
+			321427
 		</td>
 		<td>
-			640965
+			642250
 		</td>
 	</tr>
 	<tr>
@@ -44,13 +44,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/12/2026, 12:54:56 PM
+			12/14/2026, 11:51:14 PM
 		</td>
 		<td>
-			3458
+			3609
 		</td>
 		<td>
-			7069
+			7411
 		</td>
 	</tr>
 	<tr>
@@ -60,13 +60,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/9/2026, 7:38:06 PM
+			12/14/2026, 11:51:16 PM
 		</td>
 		<td>
-			582
+			586
 		</td>
 		<td>
-			1017
+			1024
 		</td>
 	</tr>
 	<tr>
@@ -124,13 +124,29 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/6/2026, 2:51:33 PM
+			12/14/2026, 11:51:17 PM
 		</td>
 		<td>
-			75
+			76
 		</td>
 		<td>
-			123
+			124
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="https://github.com/FiorenMas/lnreader-plugins">
+				lnreader-plugins
+			</a>
+		</td>
+		<td>
+			12/14/2026, 11:51:16 PM
+		</td>
+		<td>
+			41
+		</td>
+		<td>
+			74
 		</td>
 	</tr>
 	<tr>
@@ -163,22 +179,6 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 		</td>
 		<td>
 			59
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/FiorenMas/lnreader-plugins">
-				lnreader-plugins
-			</a>
-		</td>
-		<td>
-			12/11/2026, 10:37:52 PM
-		</td>
-		<td>
-			40
-		</td>
-		<td>
-			73
 		</td>
 	</tr>
 	<tr>
