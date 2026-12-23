@@ -28,13 +28,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/22/2026, 1:08:50 PM
+			12/23/2026, 12:51:33 PM
 		</td>
 		<td>
-			323745
+			324038
 		</td>
 		<td>
-			646666
+			647371
 		</td>
 	</tr>
 	<tr>
@@ -44,13 +44,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/22/2026, 1:08:44 PM
+			12/23/2026, 12:51:27 PM
 		</td>
 		<td>
-			4766
+			4976
 		</td>
 		<td>
-			9561
+			10025
 		</td>
 	</tr>
 	<tr>
@@ -76,13 +76,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/21/2026, 1:46:35 PM
+			12/23/2026, 12:51:28 PM
 		</td>
 		<td>
-			270
+			271
 		</td>
 		<td>
-			486
+			487
 		</td>
 	</tr>
 	<tr>
@@ -151,6 +151,22 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/FiorenMas/dnspeed">
+				dnspeed
+			</a>
+		</td>
+		<td>
+			12/23/2026, 12:51:29 PM
+		</td>
+		<td>
+			41
+		</td>
+		<td>
+			61
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/FiorenMas/aria2">
 				aria2
 			</a>
@@ -167,34 +183,18 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 	</tr>
 	<tr>
 		<td>
-			<a href="https://github.com/FiorenMas/dnspeed">
-				dnspeed
-			</a>
-		</td>
-		<td>
-			12/12/2026, 12:54:57 PM
-		</td>
-		<td>
-			40
-		</td>
-		<td>
-			59
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="https://github.com/FiorenMas/cloudflare-gateway-pihole-scripts">
 				cloudflare-gateway-pihole-scripts
 			</a>
 		</td>
 		<td>
-			11/20/2026, 7:23:51 PM
+			12/23/2026, 12:51:28 PM
 		</td>
 		<td>
-			35
+			37
 		</td>
 		<td>
-			54
+			56
 		</td>
 	</tr>
 	<tr>
