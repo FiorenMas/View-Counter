@@ -28,13 +28,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/25/2026, 12:48:12 PM
+			12/26/2026, 12:04:47 PM
 		</td>
 		<td>
-			324567
+			324935
 		</td>
 		<td>
-			648340
+			649116
 		</td>
 	</tr>
 	<tr>
@@ -44,13 +44,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/25/2026, 12:48:08 PM
+			12/26/2026, 12:04:43 PM
 		</td>
 		<td>
-			5366
+			5555
 		</td>
 		<td>
-			10803
+			11200
 		</td>
 	</tr>
 	<tr>
@@ -60,13 +60,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/25/2026, 12:48:10 PM
+			12/26/2026, 12:04:46 PM
 		</td>
 		<td>
-			600
+			609
 		</td>
 		<td>
-			1043
+			1052
 		</td>
 	</tr>
 	<tr>
@@ -231,6 +231,22 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/FiorenMas/komikku">
+				komikku
+			</a>
+		</td>
+		<td>
+			12/26/2026, 12:04:45 PM
+		</td>
+		<td>
+			31
+		</td>
+		<td>
+			68
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/FiorenMas/anime-extensions">
 				anime-extensions
 			</a>
@@ -243,22 +259,6 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 		</td>
 		<td>
 			73
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/FiorenMas/komikku">
-				komikku
-			</a>
-		</td>
-		<td>
-			12/25/2026, 12:48:10 PM
-		</td>
-		<td>
-			30
-		</td>
-		<td>
-			65
 		</td>
 	</tr>
 	<tr>
