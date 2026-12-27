@@ -28,13 +28,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/26/2026, 12:04:47 PM
+			12/27/2026, 12:19:06 PM
 		</td>
 		<td>
-			324935
+			325278
 		</td>
 		<td>
-			649116
+			649880
 		</td>
 	</tr>
 	<tr>
@@ -44,13 +44,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/26/2026, 12:04:43 PM
+			12/27/2026, 12:19:00 PM
 		</td>
 		<td>
-			5555
+			5797
 		</td>
 		<td>
-			11200
+			11681
 		</td>
 	</tr>
 	<tr>
@@ -60,13 +60,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/26/2026, 12:04:46 PM
+			12/27/2026, 12:19:04 PM
 		</td>
 		<td>
-			609
+			617
 		</td>
 		<td>
-			1052
+			1064
 		</td>
 	</tr>
 	<tr>
@@ -76,13 +76,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/23/2026, 12:51:28 PM
+			12/27/2026, 12:19:01 PM
 		</td>
 		<td>
-			271
+			272
 		</td>
 		<td>
-			487
+			488
 		</td>
 	</tr>
 	<tr>
@@ -92,13 +92,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/20/2026, 11:21:21 AM
+			12/27/2026, 12:19:02 PM
 		</td>
 		<td>
-			150
+			151
 		</td>
 		<td>
-			344
+			345
 		</td>
 	</tr>
 	<tr>
@@ -108,13 +108,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/11/2026, 10:37:49 PM
+			12/27/2026, 12:19:01 PM
 		</td>
 		<td>
-			143
+			144
 		</td>
 		<td>
-			331
+			332
 		</td>
 	</tr>
 	<tr>
@@ -156,13 +156,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/23/2026, 12:51:29 PM
+			12/27/2026, 12:19:02 PM
 		</td>
 		<td>
-			41
+			42
 		</td>
 		<td>
-			61
+			62
 		</td>
 	</tr>
 	<tr>
@@ -204,13 +204,13 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 			</a>
 		</td>
 		<td>
-			12/19/2026, 11:12:59 AM
+			12/27/2026, 12:19:04 PM
 		</td>
 		<td>
-			35
+			36
 		</td>
 		<td>
-			70
+			72
 		</td>
 	</tr>
 	<tr>
@@ -343,6 +343,22 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/FiorenMas/etkg">
+				etkg
+			</a>
+		</td>
+		<td>
+			12/27/2026, 12:19:02 PM
+		</td>
+		<td>
+			12
+		</td>
+		<td>
+			14
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/FiorenMas/msc.com-python-crawler">
 				msc.com-python-crawler
 			</a>
@@ -355,22 +371,6 @@ Example badge for Revanced-And-Revanced-Extended-Non-Root repository
 		</td>
 		<td>
 			15
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/FiorenMas/etkg">
-				etkg
-			</a>
-		</td>
-		<td>
-			11/11/2026, 1:09:14 PM
-		</td>
-		<td>
-			11
-		</td>
-		<td>
-			13
 		</td>
 	</tr>
 	<tr>
